@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f6f7fb;
+
+}
+.container{
+    padding: 2rem 7 rem;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 5px 10px black;
+}
+.result_images{
+    display: flex;
+    column-gap: 7rem;
+}
+.result_images img{
+    width: 100px;
+}
+.user_result img{
+    transform: rotate(90deg);
+
+}
+.cpu_result img{
+    transform: rotate(-90deg) rotateY(180deg);
+}
+.result{
+    text-align: center;
+    font-size: 2rem;
+    color: #7d2ae8;
+    margin-top: 1.5rem;
+}
+.option_image{
+    width: 50px;
+
+}
+.option_images{
+    display: flex;
+    align-items: center;
+    margin-top: 2.5rem;
+    justify-content: space-between;
+}
+
+.option_image1{
+    width: 30px;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    margin-bottom: 30px;
+    margin-left: 20px;
+    
+}
+.option_image2 p{
+    margin-left: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.option_image1 p{
+    margin-top: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.option_image3 p{
+    margin-bottom: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.option_image3{
+    cursor: pointer;
+}
+.option_image2{
+    cursor: pointer;
+}
